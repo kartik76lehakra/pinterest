@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+    <style>
+       body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+.container {
+    width: 300px;
+    margin: auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 50px;
+}
+
+.posttext {
+    display: block;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+input[type="textarea"] {
+    width: 80%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+input[type="file"] {
+    width: 80%;
+    margin: 0 auto;
+    display: block;
+    padding: 10px;
+}
+
+.btn {
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    display: block;
+    background-color: #bd081c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ee4b28;
+}
+
+.container:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+    </style>
+</head>
+<body>
+    <form method="POST" enctype="multipart/form-data">
+        <div class="container">
+
+          <label class="posttext" ><b>Post</b></label>
+          <input type="textarea" placeholder="write" rows="6" cols="10" maxlength="100" name="posttext" class="posttext" required>
+          <input type="file" name="file">
+          <button type="submit" class="btn">create</button>
+        </div>
+      
+      </form>
+</body>
+</html>
